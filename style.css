@@ -1,0 +1,63 @@
+/* ==========================================
+   Netflix風 ベースデザイン（共通）
+   ========================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #141414; /* Netflixの象徴である漆黒の黒 */
+    color: #ffffff;            /* 基本の文字色は白 */
+}
+
+/* 🌐 ヘッダーのデザイン */
+#main-header {
+    background-color: #a80e16; /* Netflixのダークグレー */
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #222222;
+}
+
+#main-header .logo {
+    color: #ffffff; /* Netflixレッド */
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+#main-header nav a {
+    color: #e5e5e5;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#main-header nav a:hover,
+#main-header nav a.active {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* 🏠 メインの枠 */
+.container {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+/* 🌐 フッターのデザイン */
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #555555;
+    font-size: 12px;
+    border-top: 1px solid #222222;
+}

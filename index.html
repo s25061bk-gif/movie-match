@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- 💡 スマホ対応のおまじないも追加！ -->
+    <title>Movie Match - Home</title>
+    <link rel="stylesheet" href="style.css"> <!-- 💡 style1.css を読み込む -->
+</head>
+<body>
+
+ <header id="main-header"> <!-- 💡 id="main-header" をつけました -->
+    <div class="logo">MovieMatch </div> <!-- 💡 ロゴ風のデザインが効くように変更 -->
+    <nav>
+        <a href="index.html" class="active">Home</a> <!-- 💡 今いるページなので active を追加 -->
+        <a href="genre.html">Recommend</a>
+        <a href="about.html">About</a>
+    </nav>
+</header>
+ 
+<main class="container"> <!-- 💡 全体を真ん中寄せにするために container で囲むと綺麗です -->
+
+    <section class="intro">
+        <h2>Welcome!</h2>
+        <p style="margin-top: 15px; color: #bbb; line-height: 1.6;">
+            Movies can change your emotions.<br>
+            This website helps people find movies<br>
+            that match their mood.
+        </p>
+    </section>
+
+    <section style="margin-top: 40px; text-align: center;">
+        <a href="genre.html" style="padding: 15px 30px; background: #E50914; color: #fff; text-decoration: none; font-weight: bold; border-radius: 6px;">Find Your Movie </a>
+    </section>
+     
+    <section class="movies" style="margin-top: 40px;">
+    <h2>Featured Movies</h2>
+    
+    <div style="display: flex; justify-content: center; gap: 15px; margin-top: 20px;">
+        
+        <img src="spiderman.jpg" alt="Movie 1" class="movie-image" 
+             data-text="【Spider-Man: Brand New Day】Even if the world forgets me... In a lonely world, Spider-Man's new story begins."
+             style="width: 30%; max-width: 180px; border-radius: 4px; transition: 0.3s; cursor: pointer;">
+        
+        <img src="toystory5.webp" alt="Movie 2" class="movie-image" 
+             data-text="【Toy Story 5】What remains unchanged even as time passes—the answer is here."
+             style="width: 30%; max-width: 180px; border-radius: 4px; transition: 0.3s; cursor: pointer;">
+        
+        <img src="starwars.jpg" alt="Movie 3" class="movie-image" 
+             data-text="【Star Wars: The Mandalorian and Grogu / The Mandalorian and Grogu】The latest 'Star Wars' film is returning to theaters."
+             style="width: 30%; max-width: 180px; border-radius: 4px; transition: 0.3s; cursor: pointer;">
+             
+    </div>
+</section>
+     
+    <section style="margin-top: 40px;">
+        <h2>Movie Message</h2>
+        <p id="message" style="color: #E50914; font-weight: bold; margin-top: 10px;">
+            Hover over a movie poster!
+        </p>
+    </section>
+
+</main>
+ 
+<footer>
+    <p>&copy; 2026 Movie Match. All rights reserved.</p>
+</footer>
+ 
+    <script src="script.js"></script>
+</body>
+</html>

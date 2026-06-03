@@ -1,0 +1,96 @@
+/* ==========================================
+   映画紹介ページ 専用デザイン
+   ========================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #141414; /* 統一された漆黒の背景 */
+    color: #ffffff;
+}
+
+/* ヘッダー・フッターはstyle1と同じデザインを継承 */
+#main-header {
+    background-color: #0f0f0f;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #222222;
+}
+
+#main-header .logo {
+    color: #E50914; /* Netflixレッド */
+    font-size: 26px;
+    font-weight: bold;
+}
+
+#main-header nav a {
+    color: #e5e5e5;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+/* 🎬 映画カード（縦に並ぶ黒いボックス） */
+.movie-box {
+    background-color: #181818; /* 背景よりほんの少し明るいダークグレー */
+    border: 1px solid #222222;
+    padding: 25px;
+    margin-bottom: 35px;
+    text-align: left;
+}
+
+/* 📸 映画の画像 */
+.movie-img {
+    display: block;
+    width: 100%;
+    max-width: 320px;
+    margin: 0 auto;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* 🏷️ 映画のタイトル */
+.movie-title {
+    margin: 20px 0 10px 0;
+    font-size: 24px;
+    color: #ffffff;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* 📝 映画の説明文 */
+.movie-desc {
+    color: #999999; /* 読みやすい少し薄いグレー */
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    padding: 10px;
+    background-color: #202020;
+    border-radius: 4px;
+}
+
+/* ⭐ お気に入りボタン（デフォルト状態） */
+.btn-fav {
+    width: 100%;
+    padding: 12px;
+    background-color: #333333; /* 落ち着いたダークグレー */
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #555555;
+    font-size: 12px;
+}
