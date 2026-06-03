@@ -34,7 +34,6 @@ body {
     font-weight: bold;
 }
 
-#main-header nav a:hover,
 #main-header nav a.active {
     color: #ffffff;
     text-decoration: underline;
