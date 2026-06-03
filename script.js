@@ -34,7 +34,6 @@ movieCards.forEach(function(card) {
     card.addEventListener('mouseover', function() {
         card.style.transform = 'scale(1.02)';
         card.style.transition = 'transform 0.2s';
-        card.style.boxShadow = '0 8px 20px rgba(255,255,255,0.1)';
     });
     card.addEventListener('mouseout', function() {
         card.style.transform = 'scale(1.0)';
